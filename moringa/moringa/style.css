@@ -1,0 +1,26 @@
+h1{
+    color:orangered
+}
+h2{
+    color:orangered
+}
+h3{
+    color:orangered
+} 
+p{
+    color:white
+}
+body{
+    background-color: #2c3e50;
+}
+
+nav a {
+    color: #c6c9cb; /* dark blue */
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e74c3c; /* red on hover */
+}
